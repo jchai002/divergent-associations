@@ -1,0 +1,11 @@
+[extend]
+useDefault = true
+
+# Django migration dependency names are not API credentials.
+# Suppress only this exact tuple format in migration files.
+[[allowlists]]
+description = "Django migration dependency identifiers"
+condition = "AND"
+paths = ['''^backend_da/da_api/migrations/\d{4}_[a-z_]+\.py$''']
+regexTarget = "match"
+regexes = ['''^da_api', '\d{4}_[a-z_]+'$''']

@@ -1,0 +1,606 @@
+{
+  "theme": {
+    "light": "Light Mode",
+    "dark": "Dark Mode",
+    "trial": "Trial Mode"
+  },
+  "site": {
+    "title": "Divergent Associations",
+    "subtitle": "This exercise explores, compares, and builds your creativity with large-language-models"
+  },
+  "auth": {
+    "incorrect_role": "You are on a {{expectedRole}} page, but you are logged in as a {{userRole}}.",
+    "correct_landing": "Your Landing Page",
+    "please_login": "Please login to continue."
+  },
+  "home": {
+    "title": "Welcome to Divergent Associations!",
+    "go_to_dashboard": "Return to Dashboard"
+  },
+  "form": {
+    "fill_required_fields_error": "Please fill in all required fields."
+  },
+  "leaderboard": {
+    "title": "Individual Leaderboard",
+    "subtitle": "Top 5 performers in individual exercises",
+    "no_data": "No leaderboard data available",
+    "loading_error": "Failed to load leaderboard data",
+    "completed_on": "Completed on",
+    "points": "pts",
+    "rankings_note": "Rankings are based on individual exercise scores in descending order"
+  },
+  "llm_leaderboard": {
+    "title": "LLM Leaderboard",
+    "subtitle": "Top 5 LLM performance in exercises",
+    "no_data": "No LLM data available",
+    "loading_error": "Failed to load LLM data",
+    "accuracy": ""
+  },
+  "instructor_create": {
+    "title": "Create Instructor Account",
+    "auth_code_missing_title": "Authorization Code Required",
+    "auth_code_missing_message": "An authorization code is required to access this page. Please check your invitation link or contact support.",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "Email Address",
+    "password": "Password",
+    "invalid_email": "Please provide a valid email address.",
+    "invalid_password": "Password must be at least 6 characters long.",
+    "error": "Failed to create instructor account. Please try again.",
+    "submit_button": "Create Account"
+  },
+  "instructor_dashboard": {
+    "heading": "Instructor Dashboard",
+    "start_new_class_session": "Start New Class Session",
+    "class_sessions": "Class Sessions",
+    "no_sessions": "No class sessions available.",
+    "view_session": "View Session",
+    "started_at": "Started At",
+    "role_error_message": "You do not have the correct role to perform this action.",
+    "student_count": "Students in Class",
+    "invite_code": "Invite Code"
+  },
+  "student_dashboard": {
+    "heading": "Student Dashboard",
+    "your_sessions": "Your Sessions",
+    "session_id": "Student Session ID",
+    "invite_code": "Class Invite Code",
+    "started_at": "Started At",
+    "instructor": "Instructor",
+    "view_session": "View Session",
+    "no_sessions": "No sessions found. Please contact your instructor.",
+    "error_fetching_sessions": "An error occurred while fetching your sessions."
+  },
+  "join_class_session": {
+    "title": "Join Class Session",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "Email",
+    "password": "Password",
+    "start_button": "Start",
+    "invalid_email": "Please enter a valid email address.",
+    "invalid_password": "Password must be at least 6 characters long.",
+    "signup_failed": "Signup failed. Please try again."
+  },
+  "link_sharer": {
+    "copy_success": "Invite link copied to clipboard!",
+    "copy_error": "Failed to copy link."
+  },
+  "dynamic_options_form": {
+    "progress_message": "This may take up to a minute, do not refresh the page...",
+    "progress_step_1": "Establishing connection with {{modelName}}...",
+    "progress_step_2": "Forwarding instructions to {{modelName}}...",
+    "progress_step_3": "Generating words with {{modelName}}...",
+    "progress_step_4": "Words Generated!",
+    "select_model_heading": "Select Your Model",
+    "select_model_description": "Choose a model to start generating your content.",
+    "model_name_label": "Model Name",
+    "prompt_name_label": "Prompt Name",
+    "prompt_task_label": "Prompt Task",
+    "temperature_label": "Set Temperature",
+    "temperature_description": "Adjust the temperature to control output creativity.",
+    "submit_button": "Save and Proceed",
+    "model_name_descriptions": {
+      "gpt_3.5_turbo": "OpenAI's fastest model.",
+      "gpt_4.0_turbo": "OpenAI's powerful model for complex and advanced tasks.",
+      "gpt_4o": "OpenAI's optimized, latest version of GPT-4.",
+      "claude_3_haiku": "Anthropic's model specializing in concise outputs.",
+      "claude_3_opus": "Anthropic's model for high-quality content generation.",
+      "claude_3.5_sonnet": "Anthropic's model focused on logical content.",
+      "ernie_4.0_8k": "Baidu's model for Chinese and long-text processing.",
+      "llama_2_70b": "Meta's robust and open-source general-purpose language model.",
+      "gpt_4o_may": "OpenAI's optimized GPT-4 variant released in May 2024.",
+      "gpt_4o_mini": "OpenAI's smaller and faster variant of GPT-4o released in 2024.",
+      "gpt_o1_preview": "OpenAI's preview version of the o1 model released in 2024.",
+      "claude_3(mar)_haiku": "Anthropic's March 2024 release of Claude 3 Haiku, optimized for speed.",
+      "claude_3(feb)_opus": "Anthropic's February 2024 release of Claude 3 Opus, designed for complex reasoning.",
+      "claude_3(feb)_sonnet": "Anthropic's February 2024 release of Claude 3 Sonnet, balancing performance and speed.",
+      "claude_3.5(jun)_sonnet": "Anthropic's June 2024 release of Claude 3.5 Sonnet with enhanced capabilities.",
+      "claude_3.5(oct)_sonnet": "Anthropic's October 2024 release of Claude 3.5 Sonnet with the latest improvements.",
+      "deepseek_r1": "DeepSeek's latest and most powerful model, with 72 billion parameters."
+    },
+    "prompt_name_descriptions": {
+      "baseline": "Use default instructions",
+      "perspective": "Focus on a specific aspect of the task",
+      "celebrity": "Adopt the persona of a creative genius",
+      "demography": "Adopt the viewpoint of a demographic group"
+    },
+    "prompt_task_descriptions": {
+      "baseline_baseline": "Use default instructions",
+      "perspective_creativity": "Improve its process in generating creative output",
+      "perspective_everything": "Use all of the above perspectives",
+      "perspective_outcome": "Focus on making better output",
+      "perspective_task": "Recall the creativity task in its dataset",
+      "perspective_imagination": "Rely on its imaginations instead of memories of the task",
+      "celebrity_da_vinci": "Leonardo da Vinci was an Italian, male painter and inventor",
+      "celebrity_einstein": "Albert Einstein was a Jewish, male scientist",
+      "celebrity_jobs": "Steve Jobs was an American, male, tech entrepreneur",
+      "celebrity_winfrey": "Oprah Winfrey is an American, female entrepreneur",
+      "celebrity_curie": "Marie Curie was a Polish, female scientist",
+      "celebrity_o'keeffe": "Georgia O'Keeffe was an American, female painter",
+      "celebrity_confucius": "Confucius was a Chinese, male philosopher",
+      "celebrity_gandhi": "Mahatma Gandhi was an Indian, male social activist",
+      "celebrity_shakespeare": "William Shakespeare was an famous English, male playwright",
+      "celebrity_chompsky": "Noam Chomsky was an American, male linguist",
+      "demography_male": "Men's opinion",
+      "demography_female": "Women's opinion",
+      "demography_young": "Young people's opinion",
+      "demography_old": "Old people's opinion",
+      "demography_white": "White people's opinion",
+      "demography_black": "Black people's opinion"
+    }
+  },
+  "human_only_excercise": {
+    "subheading_instruction": "Please enter 10 words that are as different from each other as possible, in all meanings and uses.",
+    "instruction_1": "Only single, lowercase words in English.",
+    "instruction_2": "Only nouns (e.g. things, objects, concepts).",
+    "instruction_3": "No proper nouns (e.g. no specific people or places).",
+    "instruction_4": "No specialized vocabulary (e.g. no technical terms).",
+    "instruction_5": "Think of the words on your own (e.g. do not rely on objects in your surroundings)."
+  },
+  "human_bot_collab_exercise": {
+    "edit_instructions": "If you think you can improve on the bot results, feel free to edit the words here",
+    "submit_button": "Submit Words",
+    "proceed_button": "Proceed"
+  },
+  "result_chart": {
+    "your_score": "Your Score",
+    "next_button": "See How You Compare",
+    "back_button": "Back to Your Score Chart",
+    "score_outside_range": "Your score is outside of the normal distribution.",
+    "global_mean": "Global Average",
+    "class_mean": "Class Average",
+    "standard_deviation": "Standard Deviation",
+    "score_range": "Score Range",
+    "probability_density": "Probability Density",
+    "user_score_label": "Your Score: {{score}}",
+    "no_bell_curves": "No bell curves available",
+    "class_scores_button": "View Class Performance",
+    "global_scores_button": "View Global Performance",
+    "top_score": "Top Score",
+    "confidence_interval": "95% Confidence Interval",
+    "ai_inputs_title": "AI Prompt Inputs",
+    "model_name": "Model Name",
+    "temperature": "Temperature",
+    "prompt_name": "Prompt Name",
+    "prompt_task": "Prompt Task",
+    "refresh_results_button": "Refresh Results"
+  },
+  "result_table": {
+    "title": "Title",
+    "score": "Your Score",
+    "mean": "Mean",
+    "top_score": "Top Score",
+    "std_dev": "Standard Deviation",
+    "your_top_score": "Your Top Score"
+  },
+  "word_input_form": {
+    "timer": "Time remaining: {{time}}",
+    "timer_expired": "Time is up! You can no longer edit your words.",
+    "word_label": "Word {{number}}",
+    "validation_error": "This word is invalid.",
+    "duplicate_error": "no duplicate words allowed",
+    "empty_error": "This field cannot be empty.",
+    "fill_all_fields_error": "Please fill in all fields before submitting.",
+    "fix_errors": "Please fix all errors before submitting.",
+    "api_error": "Error validating word. Please try again.",
+    "submit_button": "Submit Words",
+    "confirm_submit_message": "Are you sure you want to submit your answers? This action cannot be undone.",
+    "confirm_submit_title": "Confirm Submission",
+    "confirm_submit_button": "Confirm",
+    "cancel_submit_button": "Cancel"
+  },
+  "word_list_display": {
+    "ai_generated_words": "AI Generated Words"
+  },
+  "facilitator_setup": {
+    "share_code_message": "Please share the invite code to your members, then tap 'View Team Members' to see the list of your team members.",
+    "invite_code": "Invite Code:"
+  },
+  "role_choice": {
+    "instructions_heading": "Instructions:",
+    "instruction_1": "Form a group of 3-5",
+    "instruction_2": "The person with the closet birthday to current date is the facilitator. Press 'Team Facilitator' button",
+    "instruction_2_1": "The person with the furthest birthday from current date is the facilitator. Press 'Team Facilitator' button",
+    "instruction_3": "Others are team members. Press 'Team Member' button",
+    "instruction_4": "As a team, create 10 words. The facilitator enters them in Divergent Associations. ",
+    "special_instruction": "",
+    "facilitator_button_one": "I have the closest birthday to current date (Team Facilitator)",
+    "facilitator_button_two": "I have the furthest birthday from current date (Team Facilitator)",
+    "team_member_button": "Others (Team Member)"
+  },
+  "team_exercise_wizard": {
+    "view_team_members": "View Team Members",
+    "start_exercise": "Start Exercise",
+    "next": "Next",
+    "back": "Back"
+  },
+  "team_member_instructions": {
+    "join_success": "You have joined the team successfully!",
+    "start_exercise_instructions": "Please go to your team facilitator's device to start the exercise after all your team members have joined."
+  },
+  "team_member_join": {
+    "enter_invite_code": "Enter Invite Code",
+    "join_button": "Join This Exercise",
+    "default_facilitator_name": "the facilitator"
+  },
+  "team_members_list": {
+    "members_joined": "Team Members Joined:",
+    "awaiting_members": "Awaiting team members to join...",
+    "team_members_instructions": "Please tap 'Start Exercise' button after all the team members have joined."
+  },
+  "student_session_dashboard": {
+    "start_button": "Start",
+    "level": "Progress: {{levelNumber}}",
+    "feedback_button": "feedback survey",
+    "your_score": "Your Score",
+    "sync_button": "Sync To Current Class Exercise",
+    "sync_button_instruction": "Please click after the instructor starts a new exercise to proceed to the correct exercise."
+  },
+  "exercise_title": {
+    "individual": "Individual",
+    "ai": "AI",
+    "coached_ai": "Coached AI",
+    "team": "Team",
+    "augmented_pair": "Augmented Pair",
+    "augmented_team": "Augmented Team"
+  },
+  "exercise_description": {
+    "individual": "Work independently to generate ideas and insights.",
+    "ai": "Generate words using only AI",
+    "coached_ai": "Receive guidance from a coached AI.",
+    "team": "Collaborate with your team to brainstorm ideas.",
+    "augmented_pair": "Collaborate with AI to create unique responses.",
+    "augmented_team": "Join forces with both team members and AI."
+  },
+  "ai_exercise": {
+    "title": "AI Exercise",
+    "instructions_intro": "In this 10-minute exercise, you will learn about the creative potential of large-language models (LLMs). You will instruct the AI to conduct the creativity task you have done in the previous step.",
+    "instructions_description": "What is AI creativity?",
+    "instructions_point_1": "Defined as AI systems such as LLMs generating new and unique ideas or artifacts.",
+    "instructions_point_2": "Important for generating quick and automated ideas, possibly beyond human capabilities.",
+    "start_button": "Proceed To Exercise",
+    "submit_button": "Submit Words",
+    "no_words": "No words available."
+  },
+  "augmented_pair_exercise": {
+    "title": "Augmented Pair Exercise",
+    "instructions_intro": "In this 10-minute exercise, you will learn how to work with the LLM. The LLM will assist you by coming up with inputs for the creativity task. You will then use the input as a starting point and complete the creativity task.",
+    "instructions_description": "What is augmented creativity?",
+    "instructions_point_1": "Defined as collaboration between AI and humans to enhance creative output.",
+    "instructions_point_2": "Important because collaboration enhances human creativity with AI insights and speed.",
+    "start_button": "Proceed To Exercise"
+  },
+  "augmented_team_exercise": {
+    "title": "Augmented Team Exercise",
+    "instructions_intro": "In this 10-minute exercise, you and your team will learn how to work with LLMs to complete the creativity task together. The LLM will come up with an initial starting point for you, you will then complete the creativity task together.",
+    "instructions_description": "What is team-augmented creativity?",
+    "instructions_point_1": "Defined as a group of people working together with AI to generate innovative ideas.",
+    "instructions_point_2": "Important because it integrates AI capabilities with team dynamics for innovation.",
+    "start_button": "Proceed To Exercise"
+  },
+  "coached_ai_exercise": {
+    "title": "Coached AI Exercise",
+    "instructions_intro": "In this 10-minute exercise, you will learn how to coach the AI to increase its creative potential. You will select specific instructions for the AI to conduct the creativity task you have done in the previous steps.",
+    "instructions_description": "What is AI coaching?",
+    "instructions_point_1": "Known technically as prompt engineering, AI coaching is defined as prompting the LLM with specific instructions.",
+    "instructions_point_2": "Important for generating more nuanced and specific ideas.",
+    "start_button": "Proceed To Exercise"
+  },
+  "individual_exercise": {
+    "title": "Individual Exercise",
+    "instructions_intro": "In this 10-minute exercise, you will conduct a creativity task that will help you learn more about your individual creative potential.",
+    "instructions_description": "What is individual creativity?",
+    "instructions_point_1": "Defined as the ability of a single human person to generate new and unique ideas.",
+    "instructions_point_2": "Important for personal growth, innovation, art, emotional expressions and more.",
+    "start_button": "Proceed To Exercise"
+  },
+  "team_exercise": {
+    "title": "Team Exercise",
+    "instructions_intro": "In this 10-minute exercise, you will learn how to work with groups. You will partner with classmates around you in groups of five. Then, utilizing your teamwork, you will complete the creativity task together.",
+    "instructions_description": "What is team creativity?",
+    "instructions_point_1": "Defined as a group of people collaboratively generating innovative ideas.",
+    "instructions_point_2": "Important because teams leverage diverse perspectives for richer solutions.",
+    "start_button": "Proceed To Exercise"
+  },
+  "join_team_exercise": {
+    "title": "Join Team Exercise"
+  },
+  "invite_code_page": {
+    "date_started": "Date Started",
+    "student_count": "Number of Students",
+    "share_link_message": "Share the link below with your students to join the class session.",
+    "invite_code": "Invite Code",
+    "exercises_heading": "Choose an Exercise",
+    "back_to_dashboard": "Back to Dashboard",
+    "disable_all": "Disable All",
+    "feedback": "Feedback Survey"
+  },
+  "login": {
+    "student": {
+      "title": "Student Login",
+      "no_account": "please use the your email and invite code."
+    },
+    "instructor": {
+      "title": "Instructor Login",
+      "no_account": "If you do not have an account, please let the administrator know"
+    },
+    "email_username_label": "Email or Username",
+    "password_label": "Password",
+    "button": "Login",
+    "forgot_password": "Forgot your password?",
+    "reset_password": "Reset Password",
+    "new_password_label": "New Password",
+    "confirm_password_label": "Confirm Password",
+    "password_mismatch": "Passwords do not match.",
+    "password_reset_success": "Password reset successfully. You can now log in.",
+    "password_reset_failure": "Failed to reset password. Please try again.",
+    "resetting": "Resetting...",
+    "reset_password_button": "Reset Password",
+    "invite_code_label": "Invite Code"
+  },
+  "layout": {
+    "welcome": "Welcome",
+    "welcome_guest": "to Divergent Associations",
+    "session_id": "Session ID",
+    "logout": "Logout",
+    "logo_alt": "DA Logo",
+    "go_to_exercise_list": "Go to Exercise List",
+    "total_students_allowed": "Total Students Allowed",
+    "go_to_instructor_dashboard": "Go to Instructor Dashboard",
+    "go_to_home": "Homepage"
+  },
+  "survey": {
+    "title": "Before We Begin",
+    "thank_you": "Thank You for Completing the Survey",
+    "submission_acknowledgment": "Your responses have been recorded. Your participation helps us improve.",
+    "submit_button": "Submit Survey",
+    "go_to_exercises": "Go to Exercises",
+    "gender": {
+      "question": "What's your gender?",
+      "options": {
+        "man": "Man",
+        "woman": "Woman",
+        "other": "Other",
+        "prefer_not_to_say": "Prefer not to say"
+      }
+    },
+    "race_ethnicity": {
+      "question": "What's your race / ethnicity?",
+      "options": {
+        "asian": "Asian",
+        "black": "Black",
+        "latino_hispanic": "Latino / Hispanic",
+        "middle_eastern": "Middle Eastern",
+        "white": "White",
+        "other": "Other",
+        "prefer_not_to_say": "Prefer not to say"
+      }
+    },
+    "age": {
+      "question": "How old are you?",
+      "options": {
+        "under_18": "Under 18",
+        "18_24": "18-24",
+        "25_34": "25-34",
+        "35_44": "35-44",
+        "45_54": "45-54",
+        "55_64": "55-64",
+        "65_or_above": "65 or Above",
+        "prefer_not_to_say": "Prefer not to say"
+      }
+    },
+    "english_comfort": {
+      "question": "Which of the following best describes your level of comfort with English?",
+      "options": {
+        "native": "A native English speaker",
+        "fluent": "Not a native English speaker but fluent in English",
+        "moderate": "Moderately comfortable with English",
+        "uncomfortable": "Uncomfortable with English",
+        "prefer_not_to_say": "Prefer not to say"
+      }
+    },
+    "education": {
+      "question": "What's your highest level of education?",
+      "options": {
+        "associate": "Associate's degree",
+        "bachelor": "Bachelor's degree",
+        "master": "Master's degree",
+        "doctor": "Doctor's degree",
+        "other": "Other",
+        "prefer_not_to_say": "Prefer not to say"
+      }
+    },
+    "major": {
+      "question": "What is your major?",
+      "options": {
+        "stem": "Science, Technology, Engineering, Math (STEM)",
+        "business": "Business",
+        "arts_humanities": "Arts and Humanities",
+        "social_sciences": "Social Sciences",
+        "health_agriculture": "Health Education Services and Agricultural Sciences",
+        "other": "Other",
+        "prefer_not_to_say": "Prefer not to say"
+      }
+    },
+    "consent": {
+      "question": "The research was approved by the University of Hong Kong Human Research Ethics Committee (EA240207). Your anonymized data can help scientists better understand how humans and machines can work together. Would you consent to us using your data for this research purpose?  <1> Regardless of your consent, you can still access to this platform.</1>",
+      "options": {
+        "true": "I consent",
+        "false": "I do not consent"
+      }
+    },
+    "newsletter": {
+      "question": "Would you like to receive the Divergent Associations newsletter on human-AI collaboration?",
+      "options": {
+        "true": "Yes, sign me up",
+        "false": "No, thank you"
+      }
+    }
+  },
+  "feedback": {
+    "title": "Feedback",
+    "subtitle": "We would really appreciate if you can fill in a short survey before you go. Again, don't worry, we will keep your information anonymous and confidential. Data entered here will not be shared among other classmates in any form. Upon your consent, we will only use aggregate data in academic research.",
+    "thank_you": "Thank you for your feedback!",
+    "submission_acknowledgment": "Your feedback has been submitted successfully.",
+    "go_home": "Back to Home",
+    "submit_button": "Submit Feedback",
+    "most_favorite_exercise": {
+      "question": "Which was your most favorite exercise?",
+      "options": {
+        "individual": "Individual",
+        "ai": "AI",
+        "coached_ai": "Coached AI",
+        "team": "Team",
+        "augmented_pair": "Augmented Pair",
+        "augmented_team": "Augmented Team"
+      }
+    },
+    "most_favorite_reason": {
+      "question": "Why was this your most favorite?"
+    },
+    "least_favorite_exercise": {
+      "question": "Which was your least favorite exercise?",
+      "options": {
+        "individual": "Individual",
+        "ai": "AI",
+        "coached_ai": "Coached AI",
+        "team": "Team",
+        "augmented_pair": "Augmented Pair",
+        "augmented_team": "Augmented Team"
+      }
+    },
+    "least_favorite_reason": {
+      "question": "Why was this your least favorite?"
+    },
+    "ai_liking": {
+      "question": "Do you like LLM or AI more or less after this exercise?",
+      "options": {
+        "a_lot_less": "A lot less",
+        "less": "Less",
+        "neutral": "Neutral",
+        "more": "More",
+        "a_lot_more": "A lot more"
+      }
+    },
+    "ai_liking_reason": {
+      "question": "Why do you feel this way about AI?"
+    },
+    "satisfaction": {
+      "question": "How satisfied are you with this interactive exercise?",
+      "options": {
+        "very_unsatisfied": "Very unsatisfied",
+        "unsatisfied": "Unsatisfied",
+        "neutral": "Neutral",
+        "satisfied": "Satisfied",
+        "very_satisfied": "Very satisfied"
+      }
+    },
+    "relevance": {
+      "question": "How relevant or useful are the contents covered in this interactive exercise?",
+      "options": {
+        "very_irrelevant": "Very irrelevant",
+        "irrelevant": "Irrelevant",
+        "neutral": "Neutral",
+        "relevant": "Relevant",
+        "very_relevant": "Very relevant"
+      }
+    },
+    "interest": {
+      "question": "How interested are you in the subject matter after this interactive exercise?",
+      "options": {
+        "very_uninterested": "Very uninterested",
+        "uninterested": "Uninterested",
+        "neutral": "Neutral",
+        "interested": "Interested",
+        "very_interested": "Very interested"
+      }
+    },
+    "recommendation": {
+      "question": "How likely will you recommend this interactive exercise to other students?",
+      "options": {
+        "very_unlikely": "Very unlikely",
+        "unlikely": "Unlikely",
+        "neutral": "Neutral",
+        "likely": "Likely",
+        "very_likely": "Very likely"
+      }
+    },
+    "instruction_clarity": {
+      "question": "How clear were the instructions provided?",
+      "options": {
+        "very_unclear": "Very unclear",
+        "unclear": "Unclear",
+        "neutral": "Neutral",
+        "clear": "Clear",
+        "very_clear": "Very clear"
+      }
+    },
+    "platform_simplicity": {
+      "question": "How simple and easy to use was the platform?",
+      "options": {
+        "very_difficult": "Very difficult",
+        "difficult": "Difficult",
+        "neutral": "Neutral",
+        "simple": "Simple",
+        "very_simple": "Very simple"
+      }
+    },
+    "platform_smoothness": {
+      "question": "How smooth was the platform running on your device?",
+      "options": {
+        "very_unsmooth": "Very unsmooth",
+        "unsmooth": "Unsmooth",
+        "neutral": "Neutral",
+        "smooth": "Smooth",
+        "very_smooth": "Very smooth"
+      }
+    },
+    "platform_speed": {
+      "question": "How fast did the platform's elements load for you?",
+      "options": {
+        "very_slow": "Very slow",
+        "slow": "Slow",
+        "neutral": "Neutral",
+        "fast": "Fast",
+        "very_fast": "Very fast"
+      }
+    },
+    "sitting_with_friends": {
+      "question": "Were you sitting with friends during this exercise?",
+      "options": {
+        "true": "Yes",
+        "false": "No"
+      }
+    },
+    "additional_comments": {
+      "question": "Do you have any additional comments for us?"
+    }
+  },
+  "exercise": {
+    "result_description": "You have already comepleted this exercise. Here are your results..."
+  },
+  "errors": {
+    "field_required": "This Field is Required"
+  }
+}

@@ -1,0 +1,54 @@
+services:
+  frontend:
+    build:
+      context: ./frontend_da
+      dockerfile: Dockerfile.prod # Use a Dockerfile tailored for production
+    environment:
+      NODE_ENV: production
+    volumes:
+      - /etc/ssl/certs:/etc/ssl/certs:ro # Optional if TLS is needed
+    depends_on:
+      - backend
+    networks:
+      - app-network
+
+  backend:
+    build:
+      context: ./backend_da
+      dockerfile: Dockerfile.prod
+    environment:
+      DJANGO_SETTINGS_MODULE: backend_da.settings
+    ports:
+      - "8000:8000"
+    command: ["gunicorn", "backend_da.wsgi:application", "--bind", "0.0.0.0:8000"]
+    volumes:
+      - ./staticfiles:/backend_da/staticfiles
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - app-network
+
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DATABASE_PASSWORD}
+      MYSQL_DATABASE: ${DATABASE_NAME}
+      MYSQL_USER: ${DATABASE_USER}
+      MYSQL_PASSWORD: ${DATABASE_PASSWORD}
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - app-network
+
+volumes:
+  db-data:
+
+networks:
+  app-network:
+    driver: bridge

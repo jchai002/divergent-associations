@@ -1,0 +1,606 @@
+{
+  "theme": {
+    "light": "浅色模式",
+    "dark": "深色模式",
+    "trial": "试用模式"
+  },
+  "site": {
+    "title": "Divergent Associations",
+    "subtitle": "本练习将使用大语言模型来探索、比较和构建您的创造力"
+  },
+  "auth": {
+    "incorrect_role": "您正在 {{expectedRole}} 页面, 但是您的登录身份是 {{userRole}}",
+    "correct_landing": "登录页面",
+    "please_login": "请登录以继续"
+  },
+  "home": {
+    "title": "欢迎来到”击败机器人“互动平台",
+    "go_to_dashboard": "返回控制中心"
+  },
+  "form": {
+    "fill_required_fields_error": "请填写所有必填项"
+  },
+  "leaderboard": {
+    "title": "学生排行榜",
+    "subtitle": "个人练习前5名表现者",
+    "no_data": "暂无排行榜数据",
+    "loading_error": "加载排行榜数据失败",
+    "completed_on": "完成于",
+    "points": "分",
+    "rankings_note": "排名基于个人练习分数降序排列"
+  },
+  "llm_leaderboard": {
+    "title": "LLM排行榜",
+    "subtitle": "任务中表现最佳的LLM",
+    "no_data": "暂无LLM数据",
+    "loading_error": "加载LLM数据失败",
+    "accuracy": ""
+  },
+  "instructor_create": {
+    "title": "创建教师账号",
+    "auth_code_missing_title": "请输入授权码",
+    "auth_code_missing_message": "访问此页面需要授权码。请检查您的邀请链接或联系支持团队。",
+    "first_name": "名字",
+    "last_name": "姓氏",
+    "email": "邮箱地址",
+    "password": "密码",
+    "invalid_email": "请提供有效的邮箱地址",
+    "invalid_password": "密码长度至少为 6 个字符",
+    "error": "创建教师帐户失败，请重新尝试",
+    "submit_button": "创建账户"
+  },
+  "instructor_dashboard": {
+    "heading": "教师控制中心",
+    "start_new_class_session": "创建新的课程",
+    "class_sessions": "课程列表",
+    "no_sessions": "没有可用的课程",
+    "view_session": "查看课程",
+    "started_at": "课程日期",
+    "role_error_message": "您没有执行此操作的正确权限。",
+    "student_count": "课程学生数",
+    "invite_code": "邀请码"
+  },
+  "student_dashboard": {
+    "heading": "学生控制面板",
+    "your_sessions": "您的课程",
+    "session_id": "学生课程 ID",
+    "invite_code": "课程邀请码",
+    "started_at": "课程日期",
+    "instructor": "教师",
+    "view_session": "查看课程",
+    "no_sessions": "未找到对应课程，请联系您的授课教师",
+    "error_fetching_sessions": "获取您的课程时发生错误"
+  },
+  "join_class_session": {
+    "title": "加入课程",
+    "first_name": "名字",
+    "last_name": "姓氏",
+    "email": "电子邮箱",
+    "password": "密码",
+    "start_button": "开始",
+    "invalid_email": "请输入有效的电子邮箱地址",
+    "invalid_password": "密码长度必须至少为 6 个字符",
+    "signup_failed": "注册失败，请重新超市"
+  },
+  "link_sharer": {
+    "copy_success": "邀请链接已复制到剪贴板！",
+    "copy_error": "复制链接失败"
+  },
+  "dynamic_options_form": {
+    "progress_message": "此过程可能需要一分钟，请勿刷新页面...",
+    "progress_step_1": "正在与 {{modelName}} 建立连接...",
+    "progress_step_2": "正在向 {{modelName}} 传递指令...",
+    "progress_step_3": "正在使用 {{modelName}} 生成文本...",
+    "progress_step_4": "文本生成完成！",
+    "select_model_heading": "选择您的 AI 模型",
+    "select_model_description": "选择一个您想要的 AI 模型开始生成内容。",
+    "model_name_label": "AI 模型名称",
+    "prompt_name_label": "提示词名称",
+    "prompt_task_label": "提示词任务",
+    "temperature_label": "设置 AI 模型温度",
+    "temperature_description": "调节温度来控制 AI 输出的创造力",
+    "submit_button": "保存并继续",
+    "model_name_descriptions": {
+      "gpt_3.5_turbo": "OpenAI 最快的模型",
+      "gpt_4.0_turbo": "OpenAI 用于复杂和高级任务的强大模型",
+      "gpt_4o": "OpenAI 最新优化的 GPT-4模型",
+      "claude_3_haiku": "Anthropic 的擅长生成简洁输出模型",
+      "claude_3_opus": "Anthropic 的高质量内容生成模型",
+      "claude_3.5_sonnet": "Anthropic 专注于逻辑内容的模型",
+      "ernie_4.0_8k": "百度的擅长中文和长文本处理的模型",
+      "llama_2_70b": "Meta 的强大开源通用语言模型",
+      "gpt_4o_may": "OpenAI 于 2024 年 5 月发布的 GPT-4o 优化版本",
+      "gpt_4o_mini": "OpenAI 于 2024 年发布的 GPT-4o 轻量快速版本",
+      "gpt_o1_preview": "OpenAI 于 2024 年发布的 GPT-o1 预览版",
+      "claude_3(mar)_haiku": "Anthropic 于 2024 年 3 月发布的优化响应速度的 Claude 3 Haiku",
+      "claude_3(feb)_opus": "Anthropic 于 2024 年 2 月发布的专为复杂推理设计的 Claude 3 Opus",
+      "claude_3(feb)_sonnet": "Anthropic 于 2024 年 2 月发布的优化性能与速度的Claude 3 Sonnet",
+      "claude_3.5(jun)_sonnet": "Anthropic 于 2024 年 6 月发布的增强型Claude 3.5 Sonnet",
+      "claude_3.5(oct)_sonnet": "Anthropic 于 2024 年 10 月发布的最新改进的Claude 3.5 Sonnet",
+      "deepseek_r1": "DeepSeek 最新最强大的模型，拥有 720 亿参数"
+    },
+    "prompt_name_descriptions": {
+      "baseline": "使用默认指令",
+      "perspective": "专注在任务的一个阶段",
+      "celebrity": "扮演一个创造力方面的天才",
+      "demography": "使用不同人口特征的观点"
+    },
+    "prompt_task_descriptions": {
+      "baseline_baseline": "使用默认指令",
+      "perspective_creativity": "优化 AI 模型生成创造力输出的过程",
+      "perspective_everything": "要求 AI 模型结合以上所有视角",
+      "perspective_outcome": "要求 AI 模型专注于生成更优质的输出",
+      "perspective_task": "要求 AI 模型回忆数据库中与创造力任务相关的内容",
+      "perspective_imagination": "要求 AI 模型依赖想象力，而非对此任务的记忆",
+      "celebrity_da_vinci": "列奥纳多·达·芬奇是一位意大利男性画家和发明家",
+      "celebrity_einstein": "阿尔伯特·爱因斯坦是一位犹太裔男性科学家",
+      "celebrity_jobs": "史蒂夫·乔布斯是一位美国男性科技企业家",
+      "celebrity_winfrey": "奥普拉·温弗瑞是一位美国女性企业家",
+      "celebrity_curie": "玛丽·居里是一位波兰女性科学家",
+      "celebrity_o'keeffe": "乔治亚·欧姬芙是一位美国女性画家",
+      "celebrity_confucius": "孔子是一位中国男性哲学家",
+      "celebrity_gandhi": "圣雄甘地是一位印度男性社会活动家",
+      "celebrity_shakespeare": "莎士比亚是一位英国男性剧作家",
+      "celebrity_chompsky": "乔姆斯基是一位美国男性语言学家",
+      "demography_male": "男性观点",
+      "demography_female": "女性观点",
+      "demography_young": "年轻人观点",
+      "demography_old": "长者观点",
+      "demography_white": "白人观点",
+      "demography_black": "黑人观点"
+    }
+  },
+  "human_only_excercise": {
+    "subheading_instruction": "请输入 10 个在所有意义和用法上尽可能不同的词语",
+    "instruction_1": "仅限单个的词语",
+    "instruction_2": "仅限名词（例如：事物、物品、概念）",
+    "instruction_3": "不得使用专有名词（例如：具体的人名或地名）",
+    "instruction_4": "不得使用专业术语（例如：技术术语）",
+    "instruction_5": "请独立思考这些词语（不要依赖你周围的物品）."
+  },
+  "human_bot_collab_exercise": {
+    "edit_instructions": "如果你认为你可以改进AI生成的结果，请随意在这里编辑单词",
+    "submit_button": "提交结果",
+    "proceed_button": "继续"
+  },
+  "result_chart": {
+    "your_score": "您的分数",
+    "next_button": "查看您的分数对比情况",
+    "back_button": "返回您的分数图表",
+    "score_outside_range": "您的分数超出正态分布范围",
+    "global_mean": "全球平均分数",
+    "class_mean": "班级平均分数",
+    "standard_deviation": "标准差",
+    "score_range": "分数范围",
+    "probability_density": "概率密度",
+    "user_score_label": "您的分数： {{score}}",
+    "no_bell_curves": "无可用的正态分布曲线",
+    "class_scores_button": "查看班级表现",
+    "global_scores_button": "查看全球表现",
+    "top_score": "最高分",
+    "confidence_interval": "95% 置信区间",
+    "ai_inputs_title": "AI 提示词输入",
+    "model_name": "AI 模型名称",
+    "temperature": "AI 模型设置温度",
+    "prompt_name": "提示词名称",
+    "prompt_task": "提示词名称",
+    "refresh_results_button": "刷新结果"
+  },
+  "result_table": {
+    "title": "测试",
+    "score": "你的分数",
+    "mean": "平均分",
+    "top_score": "最高分",
+    "std_dev": "标准差",
+    "your_top_score": "你的最高分"
+  },
+  "word_input_form": {
+    "timer": "剩余时间: {{time}}",
+    "timer_expired": "时间到！您无法再编辑您的词语",
+    "word_label": "词语 {{number}}",
+    "validation_error": "该词语无效",
+    "duplicate_error": "不要使用重复词语",
+    "empty_error": "此字段不能为空",
+    "fill_all_fields_error": "请在提交前填写所有字段",
+    "fix_errors": "请在提交前修正所有错误",
+    "api_error": "验证词语时出错，请重试",
+    "submit_button": "提交词语",
+    "confirm_submit_message": "您确定要提交您的答案吗？此操作无法撤销。",
+    "confirm_submit_title": "确认提交",
+    "confirm_submit_button": "确认",
+    "cancel_submit_button": "取消"
+  },
+  "word_list_display": {
+    "ai_generated_words": "AI 模型生成词语"
+  },
+  "facilitator_setup": {
+    "share_code_message": "请分享邀请码代码给您的团队成员，然后点击‘查看组员’按钮",
+    "invite_code": "邀请代码:"
+  },
+  "role_choice": {
+    "instructions_heading": "任务说明：",
+    "instruction_1": "组成一个五人小组",
+    "instruction_2": "生日离现在最近的是组长，请按下面组长按钮",
+    "instruction_2_1": "生日离现在最远的是组长，请按下面组长按钮",
+    "instruction_3": "其他人是团队成员，请按团队成员按钮并输入组长的邀请码",
+    "instruction_4": "作为一个团队，创建10个词语。由协调员输入这些词语来挑战机器人。",
+    "special_instruction": "",
+    "facilitator_button_one": "我的生日离今天最近（我是组长）",
+    "facilitator_button_two": "我的生日离今天最远（我是组长）",
+    "team_member_button": "我是小组组员"
+  },
+  "team_exercise_wizard": {
+    "view_team_members": "查看小组成员",
+    "start_exercise": "开始任务",
+    "next": "下一页",
+    "back": "上一页"
+  },
+  "team_member_instructions": {
+    "join_success": "您已经成功加入小组任务",
+    "start_exercise_instructions": "请前往组长的设备开始小组任务"
+  },
+  "team_member_join": {
+    "enter_invite_code": "输入邀请码",
+    "join_button": "加入小组任务",
+    "default_facilitator_name": "小组组长"
+  },
+  "team_members_list": {
+    "members_joined": "已加入的组员：",
+    "awaiting_members": "等待组员的加入...",
+    "team_members_instructions": "请在所有组员都加入后,点击“开始任务”按钮"
+  },
+  "student_session_dashboard": {
+    "start_button": "开始",
+    "level": "进度：{{levelNumber}}",
+    "feedback_button": "反馈调查",
+    "your_score": "您的分数",
+    "sync_button": "同步至当前课堂任务",
+    "sync_button_instruction": "请在教师开始新任务后点击，以进入正确的任务"
+  },
+  "exercise_title": {
+    "individual": "个人练习",
+    "ai": "AI练习",
+    "coached_ai": "引导式 AI 练习",
+    "team": "团队练习",
+    "augmented_pair": "人机协同（个人）练习",
+    "augmented_team": "人机协同（团队）练习"
+  },
+  "exercise_description": {
+    "individual": "您需要独立工作，生成独特的创意词语与见解",
+    "ai": "仅使用 AI 生成词语",
+    "coached_ai": "使用指令引导 AI 生成词语",
+    "team": "与团队合作，共同进行头脑风暴",
+    "augmented_pair": "与 AI 合作，创造独特的回答",
+    "augmented_team": "与团队成员和 AI 联手合作."
+  },
+  "ai_exercise": {
+    "title": "AI 练习",
+    "instructions_intro": "在这个 10 分钟的练习中，您将了解大型语言模型（LLM）的创造潜力。您需要指示 AI 执行您在上一步完成的创造力任务。",
+    "instructions_description": "什么是 AI 的创造力？",
+    "instructions_point_1": "它指 AI 系统（如 LLM）能够生成新的、独特的想法或作品。",
+    "instructions_point_2": "这在快速生成自动化创造力想法方面具有重要性，甚至可能超越人类的能力。",
+    "start_button": "继续进行练习",
+    "submit_button": "提交词语",
+    "no_words": "暂无可用词语"
+  },
+  "augmented_pair_exercise": {
+    "title": "人机协同（个人）",
+    "instructions_intro": "在这个 10 分钟的练习中，您将学习如何与 LLM 协作。LLM 将为您提供创造力任务的一些词语，您需要审视并修改以完成创造力任务。",
+    "instructions_description": "什么是增强式创造力？",
+    "instructions_point_1": "它指 AI 与人类协作，以提升创造力输出。",
+    "instructions_point_2": "这一能力至关重要，因为协作能结合 AI 的洞察力和速度，以增强人类的创造力。",
+    "start_button": "继续进行练习"
+  },
+  "augmented_team_exercise": {
+    "title": "人机协同（团队）",
+    "instructions_intro": "在这个 10 分钟的练习中，您和您的团队将学习如何与 LLM 协作，共同完成创造力任务。LLM 将为您提供创造力任务的一些词语，您的团队需要审视并修改以完成创造力任务。",
+    "instructions_description": "什么是增强式团队创造力？",
+    "instructions_point_1": "它指一组人与 AI 共同合作，以生成创新性想法。",
+    "instructions_point_2": "这一能力至关重要，因为它融合了 AI 的能力与团队协作，从而推动创新。",
+    "start_button": "继续进行练习"
+  },
+  "coached_ai_exercise": {
+    "title": "引导式 AI 练习",
+    "instructions_intro": "在这个 10 分钟的练习中，您将学习如何引导 AI 以提升其创造潜力。您将选择特定指令，让 AI 执行您在之前完成过的创造力任务。",
+    "instructions_description": "什么是引导式AI？",
+    "instructions_point_1": "这在技术上被称为提示工程（Prompt Engineering），AI 引导指的是向 LLM 提供特定指令。",
+    "instructions_point_2": "这一技术至关重要，因为它有助于生成更细致和更具针对性的想法。",
+    "start_button": "继续进行练习"
+  },
+  "individual_exercise": {
+    "title": "个人练习",
+    "instructions_intro": "I在这个 10 分钟的练习中，您将进行一项创造力任务，以帮助您更深入地了解自身的创造潜力。",
+    "instructions_description": "什么是个人创造力？",
+    "instructions_point_1": "它指个人独立生成新颖且独特想法的能力。",
+    "instructions_point_2": "这一能力至关重要，因为它将促进个人成长、创新、艺术创作、情感表达等。",
+    "start_button": "继续进行练习"
+  },
+  "team_exercise": {
+    "title": "团队练习",
+    "instructions_intro": "在这个 10 分钟的练习中，您将学习如何与团队协作。请与周围的同学组成五人小组，并通过团队合作共同完成创造力任务。",
+    "instructions_description": "什么是团队创造力？",
+    "instructions_point_1": "它指一组人通过协作共同生成创新性想法。",
+    "instructions_point_2": "这一理论至关重要，因为一个团队能够利用多元视角，来创造出更丰富的解决方案。",
+    "start_button": "继续进行练习"
+  },
+  "join_team_exercise": {
+    "title": "加入团队练习"
+  },
+  "invite_code_page": {
+    "date_started": "开始日期",
+    "student_count": "学生人数",
+    "share_link_message": "请将以下链接分享给学生，以便学生加入课堂。",
+    "invite_code": "邀请码",
+    "exercises_heading": "请选择一个练习",
+    "back_to_dashboard": "返回控制中心",
+    "disable_all": "禁用所有练习",
+    "feedback": "反馈问卷"
+  },
+  "login": {
+    "student": {
+      "title": "学生登录",
+      "no_account": "请输入你的邮箱和邀请码."
+    },
+    "instructor": {
+      "title": "教师登录",
+      "no_account": "如果您还没有账户, 请联系管理员。"
+    },
+    "email_username_label": "电子邮件或用户名",
+    "password_label": "密码",
+    "button": "登录",
+    "forgot_password": "忘记密码？",
+    "reset_password": "重置密码",
+    "new_password_label": "新密码",
+    "confirm_password_label": "确认新密码",
+    "password_mismatch": "密码不匹配",
+    "password_reset_success": "密码重置成功，您现在可以登录了",
+    "password_reset_failure": "密码重置失败，请重试",
+    "resetting": "正在重置...",
+    "reset_password_button": "重置密码",
+    "invite_code_label": "邀请码"
+  },
+  "layout": {
+    "welcome": "欢迎",
+    "welcome_guest": "来到 “击败机器人”平台",
+    "session_id": "课程 ID",
+    "logout": "登出",
+    "logo_alt": "DA Logo",
+    "go_to_exercise_list": "前往练习列表",
+    "total_students_allowed": "允许的学生总数",
+    "go_to_instructor_dashboard": "前往教师控制中心",
+    "go_to_home": "主页"
+  },
+  "survey": {
+    "title": "在我们开始之前",
+    "thank_you": "感谢您完成问卷",
+    "submission_acknowledgment": "您的回答已被记录。您的参与将帮助我们改进这一平台。",
+    "submit_button": "提交问卷",
+    "go_to_exercises": "前往练习",
+    "gender": {
+      "question": "您的性别是？",
+      "options": {
+        "man": "男性",
+        "woman": "女性",
+        "other": "其他",
+        "prefer_not_to_say": "不愿透露"
+      }
+    },
+    "race_ethnicity": {
+      "question": "您的种族/民族是？",
+      "options": {
+        "asian": "亚裔",
+        "black": "黑人",
+        "latino_hispanic": "拉丁裔 / 西班牙裔",
+        "middle_eastern": "中东裔",
+        "white": "白人",
+        "other": "其他",
+        "prefer_not_to_say": "不愿透露"
+      }
+    },
+    "age": {
+      "question": "您的年龄是？",
+      "options": {
+        "under_18": "18岁以下",
+        "18_24": "18-24岁",
+        "25_34": "25-34岁",
+        "35_44": "35-44岁",
+        "45_54": "45-54岁",
+        "55_64": "55-64岁",
+        "65_or_above": "65岁及以上",
+        "prefer_not_to_say": "不愿透露"
+      }
+    },
+    "english_comfort": {
+      "question": "以下哪项最能描述您对英语的熟练程度？",
+      "options": {
+        "native": "母语为英语",
+        "fluent": "非母语者，但英语流利",
+        "moderate": "对英语较为熟悉",
+        "uncomfortable": "并不适应英语",
+        "prefer_not_to_say": "不愿透露"
+      }
+    },
+    "education": {
+      "question": "您的最高学历是？",
+      "options": {
+        "associate": "副学士学位",
+        "bachelor": "学士学位",
+        "master": "硕士学位",
+        "doctor": "博士学位",
+        "other": "其他",
+        "prefer_not_to_say": "不愿透露"
+      }
+    },
+    "major": {
+      "question": "你的专业是什么？",
+      "options": {
+        "stem": "科学、技术、工程、数学（STEM）",
+        "business": "商业",
+        "arts_humanities": "艺术与人文",
+        "social_sciences": "社会科学",
+        "health_agriculture": "健康教育服务与农业科学",
+        "other": "其他",
+        "prefer_not_to_say": "不愿透露"
+      }
+    },
+    "consent": {
+      "question": "本研究已获香港大学人类研究伦理委员会批准（编号：EA240207）。您的匿名数据将帮助科学家更好地理解人类与机器如何协同工作。您是否同意我们将您的数据用于此项研究？<1>无论您是否同意，仍可正常使用本平台</1>",
+      "options": {
+        "true": "我同意",
+        "false": "我不同意"
+      }
+    },
+    "newsletter": {
+      "question": "您是否希望订阅 Divergent Associations 关于人机协作的电子通讯？",
+      "options": {
+        "true": "是的，请订阅",
+        "false": "不了，谢谢"
+      }
+    }
+  },
+  "feedback": {
+    "title": "反馈问卷",
+    "subtitle": "我们非常感谢您在离开前填写一份简短的调查问卷。请放心，您的信息将保持匿名和机密。此处输入的数据不会以任何形式与任何人共享。经您同意后，我们仅会在学术研究中使用汇总数据。",
+    "thank_you": "感谢您的反馈！",
+    "submission_acknowledgment": "您的反馈已成功提交。",
+    "go_home": "返回主页",
+    "submit_button": "提交反馈",
+    "most_favorite_exercise": {
+      "question": "您最喜欢的练习是哪一个？",
+      "options": {
+        "individual": "个人练习",
+        "ai": "AI 练习",
+        "coached_ai": "引导式 AI 练习",
+        "team": "团队练习",
+        "augmented_pair": "人机协同（个人）练习",
+        "augmented_team": "人机协同（团队）练习"
+      }
+    },
+    "most_favorite_reason": {
+      "question": "为什么这是您最喜欢的练习？"
+    },
+    "least_favorite_exercise": {
+      "question": "您最不喜欢的练习是哪一个？",
+      "options": {
+        "individual": "个人练习",
+        "ai": "AI 练习",
+        "coached_ai": "引导式 AI 练习",
+        "team": "团队练习",
+        "augmented_pair": "人机协同（个人）练习",
+        "augmented_team": "人机协同（团队）练习"
+      }
+    },
+    "least_favorite_reason": {
+      "question": "为什么这是您最不喜欢的练习？"
+    },
+    "ai_liking": {
+      "question": "在完成此练习后，您对 LLM 或 AI 的喜爱程度是增加了还是减少了？",
+      "options": {
+        "a_lot_less": "大大减少",
+        "less": "减少",
+        "neutral": "保持不变",
+        "more": "增加",
+        "a_lot_more": "增加许多"
+      }
+    },
+    "ai_liking_reason": {
+      "question": "您为什么会有这样的 AI 体验？"
+    },
+    "satisfaction": {
+      "question": "您对这次互动练习的满意度如何？",
+      "options": {
+        "very_unsatisfied": "非常不满意",
+        "unsatisfied": "不满意",
+        "neutral": "保持中立",
+        "satisfied": "满意",
+        "very_satisfied": "非常满意"
+      }
+    },
+    "relevance": {
+      "question": "本次互动练习的内容对您来说有多相关或有用？",
+      "options": {
+        "very_irrelevant": "非常无关（无用）",
+        "irrelevant": "无关（无用）",
+        "neutral": "保持中立",
+        "relevant": "相关（有用）",
+        "very_relevant": "非常相关（有用）"
+      }
+    },
+    "interest": {
+      "question": "在完成此互动练习后，您对该主题的兴趣如何？",
+      "options": {
+        "very_uninterested": "非常不感兴趣",
+        "uninterested": "不感兴趣",
+        "neutral": "保持中立",
+        "interested": "感兴趣",
+        "very_interested": "非常感兴趣"
+      }
+    },
+    "recommendation": {
+      "question": "您有多大可能会向其他学生推荐此互动练习？",
+      "options": {
+        "very_unlikely": "非常不可能",
+        "unlikely": "不太可能",
+        "neutral": "保持中立",
+        "likely": "可能",
+        "very_likely": "非常可能"
+      }
+    },
+    "instruction_clarity": {
+      "question": "练习中提供的指引有多清晰？",
+      "options": {
+        "very_unclear": "非常不清晰",
+        "unclear": "不清晰",
+        "neutral": "保持中立",
+        "clear": "清晰",
+        "very_clear": "非常清晰"
+      }
+    },
+    "platform_simplicity": {
+      "question": "本平台的使用体验有多简便？",
+      "options": {
+        "very_difficult": "非常困难",
+        "difficult": "困难",
+        "neutral": "保持中立",
+        "simple": "简便",
+        "very_simple": "非常简便"
+      }
+    },
+    "platform_smoothness": {
+      "question": "本平台在您的设备上运行流畅度如何？",
+      "options": {
+        "very_unsmooth": "非常不流畅",
+        "unsmooth": "不流畅",
+        "neutral": "保持中立",
+        "smooth": "流畅",
+        "very_smooth": "非常流畅"
+      }
+    },
+    "platform_speed": {
+      "question": "本平台的内容加载速度如何？",
+      "options": {
+        "very_slow": "非常慢",
+        "slow": "较慢",
+        "neutral": "保持中立",
+        "fast": "较快",
+        "very_fast": "非常快"
+      }
+    },
+    "sitting_with_friends": {
+      "question": "在这次练习中，您是否和朋友坐在一起？",
+      "options": {
+        "true": "是",
+        "false": "否"
+      }
+    },
+    "additional_comments": {
+      "question": "您还有其他意见反馈吗？"
+    }
+  },
+  "exercise": {
+    "result_description": "您已完成此练习。以下是您的结果..."
+  },
+  "errors": {
+    "field_required": "此字段为必填项"
+  }
+}

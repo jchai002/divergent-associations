@@ -1,0 +1,109 @@
+.vscode
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.manifest
+*.spec
+
+# Django stuff:
+*.log
+local_settings.py
+
+# Database
+db.sqlite3
+*.sqlite3
+
+# Static files
+staticfiles/
+static/
+media/
+
+# Django collectstatic
+site_media/
+media/
+
+# Jupyter Notebook files
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+
+# macOS specific files
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+
+# Node modules (if using npm or yarn for frontend)
+node_modules/
+
+# Coverage reports
+htmlcov/
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+.coverage.*
+
+# MyPy type checking reports
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pylint reports
+.pylint.d/
+
+# Other IDEs and editors
+.idea/
+*.sublime-workspace
+*.sublime-project
+.project
+*.iml
+
+# PyCharm
+*.idea/
+*.run/
+*.tags
+logs/
+*.log
+
+*frontend_da/.next/*
+
+da_venv
+
+notes/
+CLAUDE.md
+!.env.example
+.venv/
+.private-release/
+.next/
+email/lambda_deployment_package/
+email/lambda_deployment_package.zip
+*.pem
+*.key
+.terraform/
+*.tfstate*
+
+email/lambda_package/
+
+*.tsbuildinfo
+
+# Private datasets stay local and must never enter public history.
+*.csv
+/backend_da/csv/

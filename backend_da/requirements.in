@@ -1,0 +1,25 @@
+# Core Django packages
+Django
+djangorestframework
+django-environ
+djangorestframework-simplejwt
+
+#env
+dotenv
+python-dotenv
+pyyaml
+
+
+# CORS headers package
+django-cors-headers
+
+# HTTP and utility libraries
+requests
+certifi
+
+# db
+ # Optional MySQL adapter: install requirements-mysql.txt
+
+# prod server
+gunicorn
+uvicorn

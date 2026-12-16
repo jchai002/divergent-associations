@@ -1,0 +1,22 @@
+# Use a lightweight Node.js base image
+FROM node:18-alpine
+
+# Set the working directory inside the container
+WORKDIR /frontend_da
+
+# Copy only necessary files into the container
+COPY package.json package-lock.json ./
+RUN npm install --omit=dev --legacy-peer-deps
+
+# Copy the built application files
+COPY .next ./.next
+COPY public ./public
+
+# Set environment variables for production
+ENV NODE_ENV=production
+
+# Expose the production port
+EXPOSE 3001
+
+# Start the application
+CMD ["npm", "run", "start"]
