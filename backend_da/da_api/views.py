@@ -262,6 +262,9 @@ class ClassSessionView(APIView):
         # Fetch the class session using the invite code
         class_session = get_object_or_404(ClassSession, invite_code=invite_code)
 
+        if class_session.instructor.profile.user_id != request.user.id:
+            return Response({'error': 'You do not have permission to update this class session.'}, status=status.HTTP_403_FORBIDDEN)
+
         # Update the active exercise, allowing None to clear the field
         class_session.active_exercise = active_exercise if active_exercise is not None else None
         class_session.save()
@@ -574,6 +577,8 @@ class ExerciseSubmitView(APIView):
     @role_required([ROLE_STUDENT])
     def post(self, request, encoded_exercise_id):
         exercise = Exercise.get_by_encoded_id(encoded_exercise_id)
+        if exercise.student_session.student.profile.user_id != request.user.id:
+            return Response({'error': 'Access denied.'}, status=status.HTTP_403_FORBIDDEN)
         language = request.data.get("language", "en")  # Default to English
         words = request.data.get("words", [])
         timer=request.data.get("timer", None)

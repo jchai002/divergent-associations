@@ -11,11 +11,6 @@ class Command(BaseCommand):
         parser.add_argument('--limit', type=int, default=0, help='Maximum rows to load; 0 loads all rows.')
 
     def handle(self, *args, **kwargs):
-        # Delete all existing records first
-        self.stdout.write(self.style.NOTICE("Deleting all existing records..."))
-        deleted_count = ChineseMachineData.objects.all().delete()[0]
-        self.stdout.write(self.style.SUCCESS(f"Deleted {deleted_count} existing records."))
-
         base_path = Path(__file__).resolve().parent.parent.parent.parent / "csv"
         file_path = base_path / "machine_data_chn.csv"
 
@@ -25,6 +20,10 @@ class Command(BaseCommand):
 
         try:
             with open(file_path, mode="r", encoding="utf-8") as file:
+                # Do not erase local data until the replacement file is open.
+                self.stdout.write(self.style.NOTICE("Deleting all existing records..."))
+                deleted_count = ChineseMachineData.objects.all().delete()[0]
+                self.stdout.write(self.style.SUCCESS(f"Deleted {deleted_count} existing records."))
                 reader = csv.DictReader(
                     file,
                     fieldnames=[
